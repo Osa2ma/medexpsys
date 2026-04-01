@@ -8,7 +8,7 @@ This is an educational and informational tool designed to help users understand 
 ## Tech Stack
 
 ### Backend
-- **Python 3.x**
+- **Python 3.11**
 - **Flask** - Web framework for building REST API endpoints
 - **Experta** - Python library for building expert systems using forward chaining inference
 
