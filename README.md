@@ -1,6 +1,5 @@
 # Medical Expert System (Medexp)
 
-## Overview
 
 **Medical Expert System** is an intelligent medical diagnosis chatbot that uses expert system rules to assist users in identifying potential diseases based on reported symptoms. The system analyzes symptom combinations and matches them against a knowledge base of 19 common medical conditions to provide probable diagnoses along with descriptions and treatment recommendations.
 
